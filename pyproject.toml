@@ -1,0 +1,54 @@
+[project]
+name = "iwasking-mouse-click"
+version = "9.0.0"
+description = "IWasKing shortcut-to-coordinate desktop controller"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "IWasKing" }]
+requires-python = ">=3.11"
+dependencies = [
+    "keyboard>=0.13.5",
+    "pywin32>=312; sys_platform == 'win32'",
+]
+keywords = ["keyboard", "mouse", "shortcut", "automation", "windows"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Desktop Environment",
+]
+
+[project.urls]
+Homepage = "https://github.com/0ra1/IWasKing-MouseClick"
+Source = "https://github.com/0ra1/IWasKing-MouseClick"
+Issues = "https://github.com/0ra1/IWasKing-MouseClick/issues"
+Releases = "https://github.com/0ra1/IWasKing-MouseClick/releases"
+
+[project.optional-dependencies]
+dev = [
+    "pillow>=12",
+    "pyinstaller>=6.22",
+    "pytest>=9",
+]
+
+[project.scripts]
+iwasking-mouse-click = "iwasking_mouseclick.main:main"
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+iwasking_mouseclick = ["assets/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

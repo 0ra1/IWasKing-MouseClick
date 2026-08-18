@@ -1,0 +1,25 @@
+"""Single source of truth for the IWasKing product identity."""
+
+APP_NAME = "IWasKing MouseClick"
+APP_SUBTITLE = "快捷键坐标控制台"
+APP_VERSION = "9.0.0"
+AUTHOR = "IWasKing"
+WINDOW_TITLE = f"{APP_NAME} · {APP_SUBTITLE}"
+
+# Minimal royal palette: ivory canvas, royal indigo structure, brass accents.
+ROYAL_INK = "#18203A"
+ROYAL_DEEP = "#11162A"
+ROYAL_SOFT = "#273150"
+IVORY = "#F7F4EC"
+PAPER = "#FFFDF8"
+BRASS = "#B8944A"
+BRASS_LIGHT = "#E4D4AA"
+INK = "#272B38"
+MUTED = "#717687"
+LINE = "#DDD7CA"
+SUCCESS = "#2F7D68"
+DANGER = "#B8584C"
+
+DISPLAY_FONT = "Georgia"
+BODY_FONT = "Microsoft YaHei UI"
+UTILITY_FONT = "Consolas"
